@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block title %}view borrowed book{% endblock %}
+
+{% block content %}
+{# In here, we will have book borrowed,borrowed date, return date #}
+<h4>View Borrowed Book</h4>
+
+<div class="view-book-borrowed">
+  {% for borrow in borrows %}
+  {% if borrow %}
+  <p><strong>Book Borrowed:</strong>{{ borrow.book_title }}</p>
+  <p><strong>Borrow Date:</strong>{{ borrow.borrow_date }}</p>
+  <p><strong>Due Date:</strong>{{ borrow.due_date }}</p>
+  <p><strong>Status:</strong>{{ borrow.book_status }}</p>
+  <p>Days Remaining:<strong></strong></p>
+  <p>Overdue:<strong class="overdue-date"></strong></p>
+  {% else %}
+  <p>You have not borrowed any books yet</p>
+  {% endif %}
+  {% endfor %}
+</div>
+<script src="{{url_for('static',filename='js/library.js')}}"></script>
+{% endblock %}

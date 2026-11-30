@@ -6,14 +6,17 @@
   <div class="available-h4">
     <h4>View Available Books Portal</h4>
   </div>
-  <div class="view-book-details">
-    <a href="{{url_for('book_details')}}">Book Details</a>
+  <div class="view-borrowed-book">
+    <a href="{{url_for('member_view_borrowed_book')}}">View Borrowed Book</a>
+  </div>
+  <div class="search-book">
+    <a href="{{url_for('search_book_form')}}">Search Book</a>
   </div>
 </div>
 {% for book in books %}
 {% if book %}
 <div class="view-all-books">
-  <span><strong>{{ book.get('book_id') }}</strong></span>|
+  <span><strong>{{ book.get('book_id') }}</strong> Book Details:<a href="{{url_for('book_details',book_id=book.book_id)}}">{{ book.book_title }}</a> </span>|
   <span><strong>{{ book.get('book_title') }}</strong></span>|
   <span><strong>{{ book.get('author') }}</strong></span>|
   <span><strong>{{ book.get('isbn') }}</strong></span>|

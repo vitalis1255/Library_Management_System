@@ -2,5 +2,26 @@
 {% block title %}book details{% endblock %}
 
 {% block content %}
-<div class="book-details"></div>
+<h4>Book Details</h4>
+<div class="book-details">
+  {% if book %}
+  <p><strong>Book ID:</strong>{{ book.book_id }}</p>
+  <p><strong>Title:</strong>{{ book.book_title }}</p>
+  <p><strong>Author</strong>{{ book.author }}</p>
+  <p><strong>Book Number</strong>{{ book.isbn }}</p>
+  <p><strong>Category:</strong>{{ book.category }}</p>
+  <p><strong>Publisher:</strong>{{ book.publisher }}</p>
+  <p><strong>Publication Year:</strong>{{ book.publication_year }}</p>
+  <p><strong>Book Edition:</strong>{{ book.edition }}</p>
+  <p><strong>Language: </strong>{{ book.language }}</p>
+  <p><strong>Book Status</strong>{{ book.book_status }}</p>
+  <p><strong>Quantity:</strong>{{ book.total_no_copies }}</p>
+  <p><strong>Available Copies:</strong>{{ book.book_available_copies }}</p>
+  <p><strong>Total no of pages:</strong>{{ book.total_no_copies }}</p>
+  <p><strong>Shelf Location:</strong>{{ book.shelf_location }}</p>
+  <p><strong>Date Added:</strong>{{ book.book_added }}</p>
+  {% else %}
+  <p><strong>No Book Available</strong></p>
+  {% endif %}
+</div>
 {% endblock %}
