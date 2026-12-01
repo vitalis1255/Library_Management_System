@@ -5,26 +5,26 @@ from wtforms.validators import DataRequired,Email,Length
 
 class AdminCreateMemberForm(FlaskForm):
   """Admin Dashboard to create members and add books to Database"""
-  name = StringField("Full Name",validators=[DataRequired(message="strings should not exceed 100 characters"),Length(min=2,max=100)])
+  full_name = StringField("Full Name",validators=[DataRequired(message="strings should not exceed 100 characters"),Length(min=2,max=100)])
   email = StringField("Email",validators=[DataRequired(message="email should not exceed 20 characters"),Email(),Length(min=15,max=20)])
   phone = IntegerField("Phone",validators=[DataRequired(message="Phone numbers should not exceed 11 digits"),Length(min=7,max=11)])
-  homeAddress = StringField("Home Address",validators=[DataRequired(message="Home address should not exceed 150 characters"),Length(min=2,max=100)])
+  home_address = StringField("Home Address",validators=[DataRequired(message="Home address should not exceed 150 characters"),Length(min=2,max=100)])
   submit = SubmitField("Create Member")
 
 
 class AddBookForm(FlaskForm):
   """Admin Add Books To Database"""
-  title = StringField("Book Title",validators=[DataRequired(message="book title should not be more than 200 characters"),Length(min=10,max=200)])
+  book_title = StringField("Book Title",validators=[DataRequired(message="book title should not be more than 200 characters"),Length(min=10,max=200)])
   author = StringField("Book Author",validators=[DataRequired(message="author's name should not exceed 30 characters"),Length(min=10,max=30)])
   isbn = IntegerField("Book ISBN Number",validators=[DataRequired(message="book number should not exceed 35 digits"),Length(min=5,max=35)])
   category = StringField("Book Category",validators=[DataRequired(message="category's characters should not exceed 30"),Length(min=7,max=30)])
   publisher = StringField("Book Publisher",validators=[DataRequired(message="publisher name should not pass 25 characters"),Length(min=10,max=25)])
-  publicationYear = IntegerField("Book Publication Year",validators=[DataRequired(message="publication year should not exceed 4 digits"),Length(min=2,max=4)])
+  publication_year = IntegerField("Book Publication Year",validators=[DataRequired(message="publication year should not exceed 4 digits"),Length(min=2,max=4)])
   edition = StringField("Book Edition",validators=[DataRequired(message="length of characters of book edition should not exceed 15"),Length(min=5,max=15)])
   language = StringField("Language Used",validators=[DataRequired(message="characters should not exceed 15"),Length(min=10,max=15)])
-  pages = IntegerField("Number of pages",validators=[DataRequired(message="digits should not exceed 5"),Length(min=2,max=1000)])
-  totalCopies = IntegerField("Total Number of copies",validators=[DataRequired(message="digits should not 6"),Length(min=2,max=300)])
-  shelfLocation = StringField("Shelf Location",validators=[DataRequired(message="characters should not 15"),Length(min=3,max=15)])
+  no_of_pages = IntegerField("Number of pages",validators=[DataRequired(message="digits should not exceed 5"),Length(min=2,max=1000)])
+  total_no_copies = IntegerField("Total Number of copies",validators=[DataRequired(message="digits should not 6"),Length(min=2,max=300)])
+  shelf_location = StringField("Shelf Location",validators=[DataRequired(message="characters should not 15"),Length(min=3,max=15)])
   submit = SubmitField("Add Book")
 
 

@@ -2,3 +2,142 @@
   margin: 0;
   padding: 0;
 }
+
+body {
+  background-color:rgb(243,246,250);
+  color: rgb(30,41,59);
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.4);
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+form label {
+  display: block;
+  margin-top: 0.7rem;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: rgb(37,99,235);
+}
+
+form input[type="password"],
+form input[type="text"],
+form input[type="number"] {
+  width: 100%;
+  padding: 0.75rem;
+  background-color:white;
+  border: 1px solid rgb(243,246,250);
+  border-radius: 6px;
+  color: rgb(30,41,59);
+  font-size: 1rem;
+  margin-bottom: 1.25rem;
+  box-sizing: border-box;
+}
+
+.btn {
+  background-color: rgb(37,99,235);
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid rgb(37,99,235);
+  border-radius: 6px;
+  color: plum;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.member-admin {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.member-h4 h4{
+  color: plum;
+}
+
+.button-a {
+  background-color: blue;
+  border: none;
+  padding: 5px 5px;
+  border-radius: 5px;
+}
+
+.button-a a {
+  text-decoration: none;
+  color: plum;
+}
+
+.action-buttons,
+.database-h3 {
+  margin-top: 0.9rem;
+  text-align: center;
+  color: plum;
+}
+
+.dash-admin {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.member-h4 {
+  margin-top: 1rem;
+  color: plum;
+}
+
+.create-admin-button,
+.view-registered-library-members {
+  padding: 5px 5px;
+  background-color: blue;
+  border: none;
+  border-radius: 3px;
+}
+
+.create-admin-button a,
+.view-registered-library-members a {
+  text-decoration: none;
+  color: plum;
+}
+
+.action-buutons {
+  text-align: center;
+  color: plum;
+  margin-top: 1rem;
+}
+
+.view-edit-delete-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 1.5rem;
+  column-gap: 20px;
+}
+
+.view-button,
+.edit-button,
+.delete-button {
+  border: none;
+  background-color: blue;
+  padding: 5px 5px;
+  border-radius: 3px;
+}
+
+.view-button a,
+.edit-button a,
+.delete-button a {
+  text-decoration: none;
+  color: plum;
+}
