@@ -54,7 +54,7 @@ class BorrowBookForm(FlaskForm):
 
 class DeleteBookForm(FlaskForm):
   """Delete a Book"""
-  bookID = StringField("Book ID",validators=[DataRequired(message="Enter book ID"),Length(min=2,max=24)])
+  book_id = StringField("Book ID",validators=[DataRequired(message="Enter book ID"),Length(min=2,max=24)])
   submit = SubmitField("Delete Book")
 
 
@@ -67,8 +67,8 @@ class memberLoginForm(FlaskForm):
 
 class ReturnBookForm(FlaskForm):
   """Admin Register Book Returned by a Member Form"""
-  borrowID = StringField("Borrow ID",validators=[DataRequired(message="borrow id needed")])
-  returnDate = StringField("Return Date",validators=[DataRequired(message="return date needed")])
+  borrow_id = StringField("Borrow ID",validators=[DataRequired(message="borrow id needed")])
+  return_date = StringField("Return Date",validators=[DataRequired(message="return date needed")])
   submit = SubmitField("Submit Returned Book")
 
 

@@ -2,7 +2,9 @@
 {% block title %}book details{% endblock %}
 
 {% block content %}
-<h4>Book Details</h4>
+<div class="book-details">
+  <h4>Book Details</h4>
+</div>
 <div class="book-details">
   {% if book %}
   <p><strong>Book ID:</strong>{{ book.book_id }}</p>
@@ -21,7 +23,7 @@
   <p><strong>Shelf Location:</strong>{{ book.shelf_location }}</p>
   <p><strong>Date Added:</strong>{{ book.book_added }}</p>
   {% else %}
-  <p><strong>No Book Available</strong></p>
+  <p><strong class="no-book-available">No Book Available</strong></p>
   {% endif %}
 </div>
 {% endblock %}
