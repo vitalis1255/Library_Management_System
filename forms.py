@@ -32,7 +32,7 @@ class  AdminRegisterForm(FlaskForm):
   """Admin Registration Form"""
   username = StringField("Username",validators=[DataRequired(message="username should not 10 characters"),Length(min=7,max=10)])
   password = PasswordField("Password",validators=[DataRequired(message="length of characters should not exceed 15"),Length(min=10,max=15)])
-  confirmPassword = PasswordField("Confirm Password",validators=[DataRequired(message="length of characters should not exceed 15"),Length(min=10,max=15)])
+  confirm_password = PasswordField("Confirm Password",validators=[DataRequired(message="length of characters should not exceed 15"),Length(min=10,max=15)])
   submit = SubmitField("Register Admin")
 
 

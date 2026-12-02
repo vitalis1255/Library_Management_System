@@ -28,7 +28,7 @@ form label {
   margin-top: 0.7rem;
   margin-bottom: 0.5rem;
   font-weight: 500;
-  font-size: 0.875rem;
+  font-size: smaller;
   color: rgb(37,99,235);
 }
 
@@ -47,12 +47,12 @@ form input[type="number"] {
 }
 
 .btn {
-  background-color: rgb(37,99,235);
+  background-color: #007BFF;
   width: 100%;
   padding: 0.75rem;
   border: 1px solid rgb(37,99,235);
   border-radius: 6px;
-  color: plum;
+  color: #FFFFFF;
   cursor: pointer;
   font-weight: 600;
   font-size: 1rem;
@@ -69,20 +69,20 @@ form input[type="number"] {
 }
 
 .button-a {
-  background-color: blue;
+  background-color: #007BFF;
   border: none;
-  padding: 5px 5px;
-  border-radius: 5px;
+  padding: 12px 12px;
+  border-radius: 6px;
 }
 
 .button-a a {
   text-decoration: none;
-  color: plum;
+  color: #FFFFFF;
 }
 
 .action-buttons,
 .database-h3 {
-  margin-top: 0.9rem;
+  margin-top: 1.5rem;
   text-align: center;
   color: plum;
 }
@@ -93,6 +93,10 @@ form input[type="number"] {
   justify-content: space-between;
 }
 
+.hr {
+  margin-top: 2rem;
+}
+
 .member-h4 {
   margin-top: 1rem;
   color: plum;
@@ -100,16 +104,20 @@ form input[type="number"] {
 
 .create-admin-button,
 .view-registered-library-members {
-  padding: 5px 5px;
-  background-color: blue;
+  padding: 12px 12px;
+  background-color: #007BFF;
   border: none;
-  border-radius: 3px;
+  border-radius: 6px;
 }
 
 .create-admin-button a,
 .view-registered-library-members a {
   text-decoration: none;
-  color: plum;
+  color: #FFFFFF;
+}
+
+.administrator {
+  color: aqua;
 }
 
 .action-buutons {
@@ -130,8 +138,8 @@ form input[type="number"] {
 .edit-button,
 .delete-button {
   border: none;
-  background-color: blue;
-  padding: 5px 5px;
+  background-color: #007BFF;
+  padding: 12px 12px;
   border-radius: 3px;
 }
 
@@ -139,5 +147,16 @@ form input[type="number"] {
 .edit-button a,
 .delete-button a {
   text-decoration: none;
+  color: #FFFFFF;
+}
+
+.new-admin {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.new-admin-h4 h4 {
   color: plum;
+  font-size: smaller;
 }

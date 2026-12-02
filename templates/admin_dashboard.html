@@ -8,7 +8,7 @@
   </div>
   <div class="create-admin">
     <button class="create-admin-button">
-      <a href="{{url_for('admin_register')}}">Register Admin</a>
+      <a href="{{url_for('admin_register')}}">Create New Admin</a>
     </button>
   </div>
   <div class="view-registered-library-members">
@@ -36,7 +36,9 @@
 
     <input type="submit" name="submit-btn" value="Create Member" class="btn">
   </form>
-  <hr>
+
+  <hr class="hr">
+
   <h3 class="database-h3">Add Books To Database</h3>
   <form method="POST">
     {{ add_book_form.hidden_tag() }}
@@ -76,6 +78,8 @@
 
     <input type="submit" name="submit-add" value="Add Book" class="btn">
   </form>
+
+  <hr class="hr">
 
   {# 3 Action Buttons(View,Edit,Delete) #}
   <h4 class="action-buutons">Action Buttons</h4>
