@@ -4,12 +4,10 @@
 {% block content %}
 <div class="dash-admin">
   <div class="admin-h3">
-    <h3 class="administrator">Administrator Dashboard</h3>
+    <h3 class="administrator">Administrator Dashboard(Create Member portal)</h3>
   </div>
   <div class="create-admin">
-    <button class="create-admin-button">
-      <a href="{{url_for('admin_register')}}">Create New Admin</a>
-    </button>
+    <a href="{{url_for('admin_register')}}">Create New Admin</a>
   </div>
   <div class="view-registered-library-members">
     <a href="{{url_for('registered_members')}}">Registered Members</a>
@@ -18,7 +16,6 @@
 <div class="admin-dash">
   <form method="POST">
     {# Create Member Library Form #}
-    <h4 class="member-h4">Member Registration Portal</h4>
 
     {{ member_form.hidden_tag() }}
 
@@ -82,22 +79,16 @@
   <hr class="hr">
 
   {# 3 Action Buttons(View,Edit,Delete) #}
-  <h4 class="action-buutons">Action Buttons</h4>
+  <h4 class="action-buttons">Action Buttons</h4>
   <div class="view-edit-delete-buttons">
     <div class="view">
-      <button class="view-button">
-        <a href="{{url_for('view_all_books')}}">View Books</a>
-      </button>
+      <a href="{{url_for('view_all_books')}}">View Books</a>
     </div>
     <div class="edit">
-      <button class="edit-button">
-        <a href="{{url_for('update_book_form')}}">Edit Book</a>
-      </button>
+      <a href="{{url_for('update_book_form')}}">Edit Book</a>
     </div>
     <div class="delete">
-      <button class="delete-button">
-        <a href="{{url_for('delete_book_form')}}">Delete Book</a>
-      </button>
+      <a href="{{url_for('delete_book_form')}}">Delete Book</a>
     </div>
   </div>
 </div>

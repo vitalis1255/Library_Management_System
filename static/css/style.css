@@ -28,7 +28,7 @@ form label {
   margin-top: 0.7rem;
   margin-bottom: 0.5rem;
   font-weight: 500;
-  font-size: smaller;
+  font-size: xx-small;
   color: rgb(37,99,235);
 }
 
@@ -55,75 +55,65 @@ form input[type="number"] {
   color: #FFFFFF;
   cursor: pointer;
   font-weight: 600;
-  font-size: 1rem;
+  font-size: x-small;
 }
 
 .member-admin {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
+  margin-top: 5px;
 }
 
-.member-h4 h4{
-  color: plum;
+.member-h4 h4,
+.admin-reg-portal{
+  color: #007BFF;
+  font-size: x-small;
 }
 
-.button-a {
+.admin-login-link a{
   background-color: #007BFF;
   border: none;
   padding: 12px 12px;
   border-radius: 6px;
-}
-
-.button-a a {
   text-decoration: none;
   color: #FFFFFF;
+  font-size: x-small;
 }
 
 .action-buttons,
 .database-h3 {
   margin-top: 1.5rem;
   text-align: center;
-  color: plum;
+  color: #007BFF;
+  font-size: x-small;
 }
 
 .dash-admin {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
+  margin-top: 5px;
 }
 
 .hr {
   margin-top: 2rem;
 }
 
-.member-h4 {
-  margin-top: 1rem;
-  color: plum;
-}
-
-.create-admin-button,
-.view-registered-library-members {
+.create-admin a,
+.view-registered-library-members a{
   padding: 12px 12px;
   background-color: #007BFF;
   border: none;
   border-radius: 6px;
-}
-
-.create-admin-button a,
-.view-registered-library-members a {
   text-decoration: none;
   color: #FFFFFF;
+  font-size: x-small;
 }
 
 .administrator {
-  color: aqua;
-}
-
-.action-buutons {
-  text-align: center;
-  color: plum;
-  margin-top: 1rem;
+  color:#007BFF;
+  font-size: x-small;
 }
 
 .view-edit-delete-buttons {
@@ -134,20 +124,16 @@ form input[type="number"] {
   column-gap: 20px;
 }
 
-.view-button,
-.edit-button,
-.delete-button {
+.view a,
+.edit a,
+.delete a {
   border: none;
   background-color: #007BFF;
   padding: 12px 12px;
-  border-radius: 3px;
-}
-
-.view-button a,
-.edit-button a,
-.delete-button a {
+  border-radius: 6px;
   text-decoration: none;
   color: #FFFFFF;
+  font-size: x-small;
 }
 
 .new-admin {
@@ -156,7 +142,64 @@ form input[type="number"] {
   justify-content: space-between;
 }
 
-.new-admin-h4 h4 {
-  color: plum;
-  font-size: smaller;
+.new-admin-h4 h4,
+.available-h4 {
+  color: #007BFF;
+  font-size: x-small;
+}
+
+form input::placeholder {
+  font-size: xx-small;
+  color: black;
+}
+
+.add-borrow-book-admin {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+
+.admin-return-dashboard a,
+.view-borrowed-book a,
+.search-book a{
+  padding: 12px 12px;
+  background-color: #007BFF;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #FFFFFF;
+  border: none;
+  font-size: x-small;
+}
+
+.heading-book_borrowed h4 {
+  color: #007BFF;
+}
+
+.registered-members-admin-view,
+.available-books,
+.available-book-borrow,
+.search-for-book {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.registered-h4 h4,
+.book-borrow-h4 h4,
+.search-h4 h4 {
+  font-size: x-small;
+  color: #007BFF;
+}
+
+.admin-dashboard-back a,
+.view-all-books a,
+.go-back-view-books a {
+  padding: 12px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007BFF;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: x-small;
 }

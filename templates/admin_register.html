@@ -2,19 +2,21 @@
 {% block title %}Admin Registration{% endblock %}
 
 {% block content %}
-<h4>Admin Registration Portal</h4>
+<h4 class="admin-reg-portal">Admin Registration Portal</h4>
 <div class="admin-account-creation">
-  {{ admin_form.hidden_tag() }}
+  <form method="POST">
+    {{ admin_form.hidden_tag() }}
 
-  {{ admin_form.username.label }}
-  {{ admin_form.username(placeholder="Create Username") }}
+    {{ admin_form.username.label }} {# form label #}
+    {{ admin_form.username(placeholder="Create Username") }} {# form input #}
 
-  {{ admin_form.password.label }}
-  {{ admin_form.password(placeholder="Create Password") }}
+    {{ admin_form.password.label }}
+    {{ admin_form.password(placeholder="Create Password") }}
 
-  {{ admin_form.confirm_password.label }}
-  {{ admin_form.confirm_password(placeholder="confirm your password") }}
+    {{ admin_form.confirm_password.label }}
+    {{ admin_form.confirm_password(placeholder="confirm your password") }}
 
-  <input type="submit" name="submit-admin" value="Register Admin" class="btn">
+    <input type="submit" name="submit-admin" value="Register New Admin" class="btn">
+  </form>
 </div>
 {% endblock %}

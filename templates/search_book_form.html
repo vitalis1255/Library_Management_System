@@ -2,7 +2,14 @@
 {% block title %}search book{% endblock %}
 
 {% block content %}
-<h4>Search Book Portal</h4>
+<div class="search-for-book">
+  <div class="search-h4">
+    <h4>Search Book Portal</h4>
+  </div>
+  <div class="go-back-view-books">
+    <a href="{{url_for('view_all_books')}}">Back to view all books</a>
+  </div>
+</div>
 <div class="search-book">
   <form method="POST">
     {{ search_form.hidden_tag() }}

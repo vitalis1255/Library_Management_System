@@ -3,7 +3,14 @@
 
 {% block content %}
 {# In here, we will have book borrowed,borrowed date, return date #}
-<h4>View Borrowed Book</h4>
+<div class="available-book-borrow">
+  <div class="book-borrow-h4">
+    <h4>View Borrowed Book Portal</h4>
+  </div>
+  <div class="view-all-books">
+    <a href="{{url_for('view_all_books')}}">Return to view all books</a>
+  </div>
+</div>
 
 <div class="view-book-borrowed">
   {% for borrow in borrows %}

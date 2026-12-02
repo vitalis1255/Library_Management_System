@@ -7,7 +7,7 @@ class AdminCreateMemberForm(FlaskForm):
   """Admin Dashboard to create members and add books to Database"""
   full_name = StringField("Full Name",validators=[DataRequired(message="strings should not exceed 100 characters"),Length(min=2,max=100)])
   email = StringField("Email",validators=[DataRequired(message="email should not exceed 20 characters"),Email(),Length(min=15,max=20)])
-  phone = IntegerField("Phone",validators=[DataRequired(message="Phone numbers should not exceed 11 digits"),Length(min=7,max=11)])
+  phone = StringField("Phone",validators=[DataRequired(message="Phone numbers should not exceed 11 digits"),Length(min=7,max=11)])
   home_address = StringField("Home Address",validators=[DataRequired(message="Home address should not exceed 150 characters"),Length(min=2,max=100)])
   submit = SubmitField("Create Member")
 
@@ -30,7 +30,7 @@ class AddBookForm(FlaskForm):
 
 class  AdminRegisterForm(FlaskForm):
   """Admin Registration Form"""
-  username = StringField("Username",validators=[DataRequired(message="username should not 10 characters"),Length(min=7,max=10)])
+  username = StringField("Username",validators=[DataRequired(message="username should not be more than 10 characters"),Length(min=7,max=10)])
   password = PasswordField("Password",validators=[DataRequired(message="length of characters should not exceed 15"),Length(min=10,max=15)])
   confirm_password = PasswordField("Confirm Password",validators=[DataRequired(message="length of characters should not exceed 15"),Length(min=10,max=15)])
   submit = SubmitField("Register Admin")
@@ -45,10 +45,10 @@ class AdminLoginForm(FlaskForm):
 
 class BorrowBookForm(FlaskForm):
   """Admin Register Book a Member Borrowed"""
-  memberID = StringField("Member ID",validators=[DataRequired(message="member id should not exceed 24 characters"),Length(min=2,max=24)])
-  bookID = StringField("Book ID",validators=[DataRequired(message="book id should not exceed 24 characters"),Length(min=2,max=24)])
-  borrowDate = StringField("Borrow Date",validators=[DataRequired(message="borrow date should not exceed 10 characters"),Length(min=2,max=10)])
-  dueDate = StringField("Due Date",validators=[DataRequired(message="due date should not exceed 10 characters"),Length(min=2,max=10)])
+  member_id = StringField("Member ID",validators=[DataRequired(message="member id should not exceed 24 characters"),Length(min=2,max=24)])
+  book_id = StringField("Book ID",validators=[DataRequired(message="book id should not exceed 24 characters"),Length(min=2,max=24)])
+  borrow_date = StringField("Borrow Date",validators=[DataRequired(message="borrow date should not exceed 10 characters"),Length(min=2,max=10)])
+  due_date = StringField("Due Date",validators=[DataRequired(message="due date should not exceed 10 characters"),Length(min=2,max=10)])
   submit = SubmitField("Register Book Borrowed")
 
 
@@ -61,7 +61,7 @@ class DeleteBookForm(FlaskForm):
 class memberLoginForm(FlaskForm):
   """Member Login Form"""
   email = StringField("Email",validators=[DataRequired(message="Enter correct email"),Email(),Length(min=15,max=20)])
-  phone = IntegerField("Phone",validators=[DataRequired(message="Phone number must be 11 digits"),Length(min=7,max=11)])
+  phone = StringField("Phone",validators=[DataRequired(message="Phone number must be 11 digits"),Length(min=7,max=11)])
   submit = SubmitField("Login Member")
 
 
@@ -74,7 +74,7 @@ class ReturnBookForm(FlaskForm):
 
 class SearchBookForm(FlaskForm):
   """Search a Book"""
-  title = StringField("Book Title",validators=[DataRequired(message="book title needed")])
+  book_title = StringField("Book Title",validators=[DataRequired(message="book title needed")])
   author = StringField("Book Author",validators=[DataRequired(message="book author is required")])
   isbn = IntegerField("Book ISBN Number",validators=[DataRequired(message="book isbn number is required")])
   category = StringField("Book Category",validators=[DataRequired(message="book category needed")])
@@ -83,14 +83,14 @@ class SearchBookForm(FlaskForm):
 
 class UpdateBookForm(FlaskForm):
   """Update Book Form by Admin"""
-  bookID = StringField("Book ID",validators=[DataRequired(message="book id needed"),Length(min=10,max=24)])
-  title = StringField("Book Title",validators=[DataRequired(message="book title needed"),Length(min=10,max=200)])
+  book_id = StringField("Book ID",validators=[DataRequired(message="book id needed"),Length(min=10,max=24)])
+  book_title = StringField("Book Title",validators=[DataRequired(message="book title needed"),Length(min=10,max=200)])
   author = StringField("Book Author",validators=[DataRequired(message="book author is required"),Length(min=10,max=30)])
   isbn = IntegerField("Book ISBN Number",validators=[DataRequired(message="book ISBN number needed"),Length(min=5,max=35)])
   category = StringField("Book Category",validators=[DataRequired(message="book category is required"),Length(min=7,max=30)])
   publisher = StringField("Book Publisher",validators=[DataRequired(message="book publisher needed"),Length(min=10,max=25)])
-  publicationYear = StringField("Book Publication Year",validators=[DataRequired(message="Book publication year is required"),Length(min=2,max=4)])
+  publication_year = StringField("Book Publication Year",validators=[DataRequired(message="Book publication year is required"),Length(min=2,max=4)])
   edition = StringField("Book Edition",validators=[DataRequired(message="book edition needed"),Length(min=5,max=15)])
-  totalCopies = IntegerField("Total Number of copies",validators=[DataRequired(message="total no of copies needed"),Length(min=1,max=300)])
-  pages = IntegerField("Total Number of pages",validators=[DataRequired(message="total no of pages needed"),Length(min=100,max=1000)])
-  submit = SubmitField("Update Book")
+  total_no_copies = IntegerField("Total Number of copies",validators=[DataRequired(message="total no of copies needed"),Length(min=1,max=300)])
+  no_of_pages = IntegerField("Total Number of pages",validators=[DataRequired(message="total no of pages needed"),Length(min=100,max=1000)])
+  submit = SubmitField("Update Book Information")
