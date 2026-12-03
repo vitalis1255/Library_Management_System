@@ -19,6 +19,10 @@ def member_login_form():
   form = memberLoginForm()#form is the backend form
   return render_template('member_login_form.html',form=form)
 
+@app.route("/logout")
+def logout():
+  """Logout Session"""
+
 
 
 @app.route("/admin_register_member",methods=['GET','POST'])

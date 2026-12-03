@@ -7,7 +7,12 @@
     <link rel="stylesheet" href="{{url_for('static', filename='css/style.css')}}">
   </head>
   <body>
-    {# Get a member username #}
+    <header>
+      <div class="header-image">
+        <img src="{{url_for('static',filename='image/library_logo.png')}}">
+      </div>
+    </header>
+    {# Get a member email #}
     {% if session.get('email') %}
     <div class="navigationBar">
       <div class="portal">
@@ -15,7 +20,7 @@
       </div>
       <div class="user-profile">
         <span>User Info: <strong>{{ session.get('email') }}</strong>({{ session.get('phone') }})</span>
-        <a href="{{url_for('logout')}}" class="logout-btn">Logout</a>
+        <a href="{{url_for('logout')}}" class="btn">Logout</a>
       </div>
     </div>
     {% endif %}
@@ -34,5 +39,9 @@
 
       {% endblock %}
     </div>
+    <footer>
+      &copy;<span class="get-year"></span>. All rights Reserved-Library Management System
+    </footer>
+    <script src="{{url_for('static',filename='js/library.js')}}"></script>
   </body>
 </html>
