@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block title %}create member account{% endblock %}
+
+{% block content %}
+<h4 class="member-h4">Member Create Account Portal</h4>
+<div class="member-create-account">
+  <form method="POST">
+    {# Create Member Library Form #}
+
+    {{ member_form.hidden_tag() }}
+
+    {{ member_form.full_name.label }}
+    {{ member_form.full_name(placeholder="Enter your full name",autocomplete="off") }}
+
+    {{ member_form.email.label }}
+    {{ member_form.email(placeholder="Email sample: izu@gmail.com",autocomplete="off") }}
+
+    {{ member_form.phone.label }}
+    {{ member_form.phone(placeholder="Enter phone number") }}
+
+    {{ member_form.home_address.label }}
+    {{ member_form.home_address(placeholder="Enter your home address",autocomplete="off") }}
+
+    <input type="submit" name="submit-btn" value="Create Member" class="btn">
+  </form>
+</div>
+{% endblock %}

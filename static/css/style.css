@@ -1,3 +1,4 @@
+/*Desktop*/
 *{
   margin: 0;
   padding: 0;
@@ -29,7 +30,7 @@ form label {
   margin-top: 0.7rem;
   margin-bottom: 0.5rem;
   font-weight: 500;
-  font-size: xx-small;
+  font-size: 8px;
   color: rgb(37,99,235);
 }
 
@@ -40,9 +41,9 @@ form input[type="number"] {
   padding: 0.75rem;
   background-color:white;
   border: 1px solid rgb(243,246,250);
-  border-radius: 6px;
+  border-radius: 0.375rem;
   color: rgb(30,41,59);
-  font-size: 1rem;
+  font-size: 8px;
   margin-bottom: 1.25rem;
   box-sizing: border-box;
 }
@@ -56,7 +57,7 @@ form input[type="number"] {
   color: #FFFFFF;
   cursor: pointer;
   font-weight: 600;
-  font-size: x-small;
+  font-size: 8px;
   transition: background-color 0.5s ease-in-out;
 }
 
@@ -74,13 +75,13 @@ form input[type="number"] {
 .member-h4 h4,
 .admin-reg-portal{
   color: #007BFF;
-  font-size: x-small;
+  font-size: 8px;
 }
 
 .admin-login-link a{
   background-color: #007BFF;
   border: none;
-  padding: 12px 12px;
+  padding: 8px 8px;
   border-radius: 6px;
   text-decoration: none;
   color: #FFFFFF;
@@ -113,13 +114,13 @@ form input[type="number"] {
 
 .create-admin a,
 .view-registered-library-members a{
-  padding: 12px 12px;
+  padding: 8px 8px;
   background-color: #007BFF;
   border: none;
   border-radius: 6px;
   text-decoration: none;
   color: #FFFFFF;
-  font-size: x-small;
+  font-size: 8px;
   transition: background-color 0.5s ease-in-out;
 }
 
@@ -130,7 +131,7 @@ form input[type="number"] {
 
 .administrator {
   color:#007BFF;
-  font-size: x-small;
+  font-size: 8px;
 }
 
 .view-edit-delete-buttons {
@@ -148,11 +149,11 @@ form input[type="number"] {
 .returnBook a {
   border: none;
   background-color: #007BFF;
-  padding: 12px 12px;
+  padding: 8px 8px;
   border-radius: 6px;
   text-decoration: none;
   color: #FFFFFF;
-  font-size: x-small;
+  font-size: 7px;
   transition: background-color 0.5s ease-in-out;
 }
 
@@ -172,11 +173,11 @@ form input[type="number"] {
 .new-admin-h4 h4,
 .available-h4 {
   color: #007BFF;
-  font-size: x-small;
+  font-size: 8px;
 }
 
 form input::placeholder {
-  font-size: xx-small;
+  font-size: 8px;
   color: black;
 }
 
@@ -190,13 +191,13 @@ form input::placeholder {
 .admin-return-dashboard a,
 .view-borrowed-book a,
 .search-book a{
-  padding: 12px 12px;
+  padding: 8px 8px;
   background-color: #007BFF;
   border-radius: 6px;
   text-decoration: none;
   color: #FFFFFF;
   border: none;
-  font-size: x-small;
+  font-size: 8px;
   transition: background-color 0.5s ease-in-out;
 }
 
@@ -227,8 +228,9 @@ form input::placeholder {
 .update-h4 h4,
 .delete-book-h4 h4,
 .return-book h4,
-.book-details h4 {
-  font-size: x-small;
+.book-details h4,
+.member-h4 {
+  font-size: 8px;
   color: #007BFF;
 }
 
@@ -236,13 +238,13 @@ form input::placeholder {
 .view-all-books a,
 .go-back-view-books a,
 .update-dashboard a {
-  padding: 12px 12px;
+  padding: 8px 8px;
   border: none;
   border-radius: 6px;
   background-color: #007BFF;
   color: #FFFFFF;
   text-decoration: none;
-  font-size: x-small;
+  font-size: 8px;
   transition: background-color 0.5s ease-in-out;
 }
 
@@ -254,14 +256,14 @@ form input::placeholder {
 }
 
 .no-book-available {
-  font-size: x-small;
+  font-size: 8px;
 }
 
 footer {
   display: flex;
   flex-direction: row;
   justify-content: center;
-  font-size: x-small;
+  font-size: 8px;
   color: black;
 }
 
@@ -282,4 +284,23 @@ header {
 .header-image img {
   width: 200px;
   height: 70px;
+}
+
+/*phone*/
+@media (max-width:350px) {
+  body {
+
+  }
+
+  .container {
+
+  }
+
+  form label {
+
+  }
+
+  form input {
+
+  }
 }

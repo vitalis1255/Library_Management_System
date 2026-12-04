@@ -1,5 +1,5 @@
 from flask import Flask,render_template,redirect,url_for,session,flash
-from forms import AdminCreateMemberForm,AdminLoginForm,AdminRegisterForm,AddBookForm,BorrowBookForm,DeleteBookForm,memberLoginForm,ReturnBookForm,SearchBookForm,UpdateBookForm
+from forms import MemberCreateAccountForm,AdminLoginForm,AdminRegisterForm,AddBookForm,BorrowBookForm,DeleteBookForm,memberLoginForm,ReturnBookForm,SearchBookForm,UpdateBookForm
 from datetime import datetime
 
 app = Flask(__name__)
@@ -41,13 +41,18 @@ def admin_login():
 
 
 
-@app.route("/admin_dashboard_reg",methods=['GET','POST'])
-def admin_dashboard():
-  """Admin Dashboard"""
-  member_form = AdminCreateMemberForm()
+@app.route("/admin_add_book",methods=['GET','POST'])
+def admin_add_books():
+  """Admin Add Books"""
   add_book_form = AddBookForm()
+  return render_template('admin_add_book_form.html',add_book_form=add_book_form)
 
-  return render_template('admin_dashboard.html',member_form=member_form,add_book_form=add_book_form)
+
+@app.route("/member_create_account_portal",methods=['GET','POST'])
+def member_create_account():
+  """Member Create Account"""
+  member_form = MemberCreateAccountForm()
+  return render_template('member_create_account_form.html',member_form=member_form)
 
 
 

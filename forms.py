@@ -3,7 +3,7 @@ from wtforms import StringField,SubmitField,PasswordField,IntegerField
 from wtforms.validators import DataRequired,Email,Length
 
 
-class AdminCreateMemberForm(FlaskForm):
+class MemberCreateAccountForm(FlaskForm):
   """Admin Dashboard to create members and add books to Database"""
   full_name = StringField("Full Name",validators=[DataRequired(message="strings should not exceed 100 characters"),Length(min=2,max=100)])
   email = StringField("Email",validators=[DataRequired(message="email should not exceed 20 characters"),Email(),Length(min=15,max=20)])

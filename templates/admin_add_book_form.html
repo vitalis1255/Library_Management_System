@@ -1,0 +1,75 @@
+{% extends 'base.html' %}
+{% block title %}Administrator Dashboard{% endblock %}
+
+{% block content %}
+<div class="dash-admin">
+  <div class="admin-h3">
+    <h3 class="administrator">Admin Add Book</h3>
+  </div>
+  <div class="create-admin">
+    <a href="{{url_for('admin_register')}}">Create New Admin</a>
+  </div>
+  <div class="view-registered-library-members">
+    <a href="{{url_for('registered_members')}}">Registered Members</a>
+  </div>
+</div>
+<div class="admin-dash">
+  <form method="POST">
+    {{ add_book_form.hidden_tag() }}
+
+    {{ add_book_form.book_title.label }}
+    {{ add_book_form.book_title(placeholder="Enter book title",autocomplete="off") }}
+
+    {{ add_book_form.author.label }}
+    {{ add_book_form.author(placeholder="Enter author's name",autocomplete="off") }}
+
+    {{ add_book_form.isbn.label }}
+    {{ add_book_form.isbn(placeholder="Enter book's ISBN number") }}
+
+    {{ add_book_form.category.label }}
+    {{ add_book_form.category(placeholder="Enter book category",autocomplete="off") }}
+
+    {{ add_book_form.publisher.label }}
+    {{ add_book_form.publisher(placeholder="Enter publisher name",autocomplete="off") }}
+
+    {{ add_book_form.publication_year.label }}
+    {{ add_book_form.publication_year(placeholder="Enter publication year") }}
+
+    {{ add_book_form.edition.label }}
+    {{ add_book_form.edition(placeholder="Enter book edition") }}
+
+    {{ add_book_form.language.label }}
+    {{ add_book_form.language(placeholder="Enter language used in writing the book") }}
+
+    {{ add_book_form.no_of_pages.label }}
+    {{ add_book_form.no_of_pages(placeholder="Enter total pages in the book") }}
+
+    {{ add_book_form.total_no_copies.label }}
+    {{ add_book_form.total_no_copies(placeholder="Enter total number of copies") }}
+
+    {{ add_book_form.shelf_location.label }}
+    {{ add_book_form.shelf_location(placeholder="Enter book location in the library") }}
+
+    <input type="submit" name="submit-add" value="Add Book" class="btn">
+  </form>
+
+  <hr class="hr">
+
+  {# 3 Action Buttons(View,Edit,Delete) #}
+  <h4 class="action-buttons">Action Buttons</h4>
+  <div class="view-edit-delete-buttons">
+    <div class="view">
+      <a href="{{url_for('view_all_books')}}">View Books</a>
+    </div>
+    <div class="edit">
+      <a href="{{url_for('update_book_form')}}">Update Book</a>
+    </div>
+    <div class="delete">
+      <a href="{{url_for('delete_book_form')}}">Delete Book</a>
+    </div>
+    <div class="returnBook">
+      <a href="{{url_for('return_book_form')}}">Return Book</a>
+    </div>
+  </div>
+</div>
+{% endblock %}
