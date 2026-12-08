@@ -24,7 +24,11 @@
         <div class="main-dashboard-background-color">
           <div class="main-container">
             <div class="sidebar">
-              <div class="head">Icon</div>
+              <div class="head">
+                <div class="image-png">
+                  <img src="{{url_for('static',filename='image/library_logo.png')}}">
+                </div>
+              </div>
               <div class="side1">
                 <a href="{{url_for('admin_dashboard_portal_view')}}" class="menu-item">
                   <img src="{{url_for('static',filename='image/sign-railroad-fill.svg')}}">
@@ -107,10 +111,11 @@
           </div>
         </div>
       </div>
-    </div>
-    <footer>
-      Copyright &copy;<span class="get-year"></span>Library Management System. All rights Reserved
+      <footer>
+      Copyright &copy;<span class="get-year"></span>
+      Library Management System. All rights Reserved
     </footer>
+    </div>
     <script src="{{url_for('static',filename='js/library.js')}}"></script>
   </body>
 </html>

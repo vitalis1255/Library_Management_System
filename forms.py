@@ -49,7 +49,7 @@ class BorrowBookForm(FlaskForm):
   book_id = StringField("Book ID",validators=[DataRequired(message="book id should not exceed 24 characters"),Length(min=2,max=24)])
   borrow_date = StringField("Borrow Date",validators=[DataRequired(message="borrow date should not exceed 10 characters"),Length(min=2,max=10)])
   due_date = StringField("Due Date",validators=[DataRequired(message="due date should not exceed 10 characters"),Length(min=2,max=10)])
-  submit = SubmitField("Register Book Borrowed")
+  submit = SubmitField("Borrow Book")
 
 
 class DeleteBookForm(FlaskForm):
@@ -93,4 +93,4 @@ class UpdateBookForm(FlaskForm):
   edition = StringField("Book Edition",validators=[DataRequired(message="book edition needed"),Length(min=5,max=15)])
   total_no_copies = IntegerField("Total Number of copies",validators=[DataRequired(message="total no of copies needed"),Length(min=1,max=300)])
   no_of_pages = IntegerField("Total Number of pages",validators=[DataRequired(message="total no of pages needed"),Length(min=100,max=1000)])
-  submit = SubmitField("Update Book Information")
+  submit = SubmitField("Update Book")
