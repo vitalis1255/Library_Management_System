@@ -25,6 +25,13 @@ def logout():
 
 
 
+
+@app.route("/admin_dashboard_portal")
+def admin_dashboard_portal_view():
+  """Admin Dashboard Portal"""
+  return render_template('admin_dashboard.html')
+
+
 @app.route("/admin_register_member",methods=['GET','POST'])
 def admin_register():
   """Admin Registration Page"""
@@ -48,11 +55,22 @@ def admin_add_books():
   return render_template('admin_add_book_form.html',add_book_form=add_book_form)
 
 
+
+
+@app.route("/admin_notification_portal")
+def admin_notification():
+  """Admin Notification Portal"""
+  return render_template('admin_notification.html')
+
+
+
+
 @app.route("/member_create_account_portal",methods=['GET','POST'])
 def member_create_account():
   """Member Create Account"""
   member_form = MemberCreateAccountForm()
   return render_template('member_create_account_form.html',member_form=member_form)
+
 
 
 
@@ -63,10 +81,12 @@ def registered_members():
 
 
 
+
 @app.route("/book_details/<int:book_id>")
 def book_details(book_id):
   """Book Details"""
   return render_template("book_details.html")
+
 
 
 
@@ -75,6 +95,7 @@ def borrow_form():
   """Borrow Book"""
   form = BorrowBookForm()
   return render_template('borrow_form.html',form=form)
+
 
 
 
@@ -93,11 +114,13 @@ def member_view_borrowed_book():
 
 
 
+
 @app.route("/return_book",methods=['GET','POST'])
 def return_book_form():
   """Return Book"""
   form = ReturnBookForm()
   return render_template('return_book_form.html',form=form)
+
 
 
 
@@ -111,6 +134,7 @@ def search_book_form():
 
 
 
+
 @app.route("/update_book",methods=['GET','POST'])
 def update_book_form():
   """Update Book"""
@@ -120,10 +144,21 @@ def update_book_form():
 
 
 
+
 @app.route("/view_all_books_available")
 def view_all_books():
   """View all Books"""
   return render_template('view_all_books.html')
+
+
+
+
+
+@app.route("/help_users")
+def help():
+  """Help Library Users"""
+  return render_template('help.html')
+
 
 
 

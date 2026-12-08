@@ -218,7 +218,6 @@ body {
 .container {
   display: flex;
   flex-direction: column;
-  background-color: white;
   width: 580px;
   height: 100%;
   margin: 14px 14px;
