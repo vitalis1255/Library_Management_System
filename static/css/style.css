@@ -1,11 +1,11 @@
 /*Desktop*/
 *{
   margin: 0;
-  padding: 0;
+  padding:0;
 }
 
 body {
-  background-color:rgb(243,246,250);
+  background-color: white;
   color: rgb(30,41,59);
   font-family: Arial, Helvetica, sans-serif;
   margin: 0;
@@ -13,16 +13,216 @@ body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  width: 100%;
+  z-index: 1;
+}
+
+.main-background-color {
+  position: relative;
+  background-color: rgb(255,227,216);
+  min-height: 100vh;
+  margin: 120px 120px;
+  border-radius: 10px;
+  padding: 10px 10px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.light-peak-background-color {
+  position: relative;
+  background-color: rgb(233,208,215);
+  min-height: 100vh;
+  color: rgb(30,41,59);
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  margin: 25px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  box-sizing: border-box;
+}
+
+.main-dashboard-background-color{
+  background-color: #FFF0EA;
+  min-height: 100vh;
+  margin: 5px 5px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  overflow-y: hidden;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: row;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  row-gap: 0.2rem;
+  background-color: white;
+  width: 200px;
+  height: 100vh;
+  border-radius: 8px;
+}
+
+.head{
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 50px;
+  margin-left: 7px;
+  width: 100px;
+  padding: 5px 5px;
+}
+
+
+.side1 a {
+  width: 80px;
+  height: 10px;
+  text-align: center;
+  margin-left: 16px;
+  padding: 10px 15px;
+  text-decoration: none;
+  font-size: x-small;
+}
+
+.side2 a {
+  width: 90px;
+  height: 10px;
+  margin-left: 16px;
+  padding: 10px 15px;
+  text-decoration: none;
+  font-size: x-small;
+}
+
+.side3 a {
+  width: 60px;
+  height: 10px;
+  margin-left: 16px;
+  font-size: x-small;
+  padding: 10px 15px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.side4 a {
+  width: 90px;
+  height: 10px;
+  margin-left: 15px;
+  padding: 10px 15px;
+  font-size: x-small;
+  text-align: center;
+  text-decoration: none;
+}
+
+.side5 a {
+  width: 90px;
+  height: 10px;
+  margin-left: 16px;
+  padding: 10px 15px;
+  font-size: x-small;
+  text-align: center;
+  text-decoration: none;
+}
+
+.side6 a {
+  width: 90px;
+  height: 10px;
+  margin-left: 16px;
+  padding: 10px 15px;
+  font-size: x-small;
+  text-align: center;
+  text-decoration: none;
+}
+
+.side7 a {
+  width: 90px;
+  height: 10px;
+  margin-left: 16px;
+  padding: 10px 15px;
+  font-size: x-small;
+  text-align: center;
+  text-decoration: none;
+}
+
+.side8 a {
+  width: 110px;
+  height: 10px;
+  margin-left: 16px;
+  padding: 10px 10px;
+  font-size: x-small;
+  text-align: center;
+  text-decoration: none;
+}
+
+.side9 a {
+  width: 60px;
+  height: 10px;
+  margin-left: 16px;
+  padding: 10px 15px;
+  font-size: x-small;
+  text-align: center;
+  text-decoration: none;
+}
+
+.side10 a {
+  width: 90px;
+  height: 10px;
+  margin-left: 16px;
+  padding: 10px 15px;
+  font-size: x-small;
+  text-align: center;
+  text-decoration: none;
+}
+
+.menu-item {
+  display: flex;
+  color: black;
+  transition: 0.3s ease;
+  border-radius: 10px;
+  column-gap: 5px;
+}
+
+.menu-item img {
+  width: 10px;
+  height: 10px;
+  filter: brightness(0);
+  transition: 0.3s ease;
+}
+
+.menu-item:hover {
+  color: white;
+  background-color: plum;
+}
+
+.menu-item:hover img {
+  filter: brightness(0) invert(1);
+}
+.search-dashboard {
+  display: block;
+}
+
+.search {
+  display: flex;
+  flex-direction: row;
+  background-color: white;
+  width: 580px;
+  height: 30px;
+  margin: 14px 14px;
+  border-radius: 10px;
 }
 
 .container {
-  box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.4);
-  max-width: 490px;
-  margin: 2rem auto;
-  padding: 1rem 1rem;
-  width: 100%;
-  box-sizing: border-box;
-  margin-top: 100px;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  width: 580px;
+  height: 100%;
+  margin: 14px 14px;
+  border-radius: 10px;
 }
 
 form label {

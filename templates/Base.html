@@ -1,43 +1,112 @@
-<DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width-device-width, intial-scale=1.0">
+    <meta name="viewport" content="width=device-width, intial-scale=1.0">
     <title>Library Management System</title>
-    <link rel="stylesheet" href="{{url_for('static', filename='css/style.css')}}">
+    
   </head>
   <body>
-    <header>
-      <div class="header-image">
-        <img src="{{url_for('static',filename='image/library_logo.png')}}">
+    <div class="main-background-color">
+      {# Get a member email #}
+      {% if session.get('email') %}
+      <div class="navigationBar">
+        <div class="portal">
+          <h4>Library Management System Portal</h4>
+        </div>
+        <div class="user-profile">
+          <span>User Info: <strong>{{ session.get('email') }}</strong>({{ session.get('phone') }})</span>
+          <a href="{{url_for('logout')}}" class="btn">Logout</a>
+        </div>
       </div>
-    </header>
-    {# Get a member email #}
-    {% if session.get('email') %}
-    <div class="navigationBar">
-      <div class="portal">
-        <h4>Library Management System Portal</h4>
-      </div>
-      <div class="user-profile">
-        <span>User Info: <strong>{{ session.get('email') }}</strong>({{ session.get('phone') }})</span>
-        <a href="{{url_for('logout')}}" class="btn">Logout</a>
-      </div>
-    </div>
-    {% endif %}
-    <div class="container">
-      {% with messages = get_flashed_messages() %}
-      {% if messages %}
-      <ul class="message">
-        {% for message in messages %}
-        <li>{{ message }}</li>
-        {% endfor %}
-      </ul>
       {% endif %}
-      {% endwith %}
+      <div class="light-peak-background-color">
+        <div class="main-dashboard-background-color">
+          <div class="main-container">
+            <div class="sidebar">
+              <div class="head">Icon</div>
+              <div class="side1">
+                <a href="#" class="menu-item">
+                  <img src="{{url_for('static',filename='image/sign-railroad-fill.svg')}}">
+                  Dashboard
+                </a>
+              </div>
+              <div class="side2">
+                <a href="#" class="menu-item">
+                  <img src="{{url_for('static',filename='image/emoji-sunglasses-fill.svg')}}">
+                  Admin Login
+                </a>
+              </div>
+              <div class="side3">
+                <a href="#" class="menu-item">
+                  <img src="{{url_for('static',filename='image/people.svg')}}">
+                  Users
+                </a>
+              </div>
+              <div class="side4">
+                <a href="#" class="menu-item">
+                  <img src="{{url_for('static',filename='image/book.svg')}}">
+                  View Books
+                </a>
+              </div>
+              <div class="side5">
+                <a href="{{url_for('member_login_form')}}" class="menu-item">
+                  <img src="{{url_for('static',filename='image/person.svg')}}">
+                  User Login
+                </a>
+              </div>
+              <div class="side6">
+                <a href="#" class="menu-item">
+                  <img src="{{url_for('static',filename='image/person-check-fill.svg')}}">
+                  Create User
+                </a>
+              </div>
+              <div class="side7">
+                <a href="#" class="menu-item">
+                  <img src="{{url_for('static',filename='image/bookmark-dash.svg')}}">
+                  Borrow Book
+                </a>
+              </div>
+              <div class="side8">
+                <a href="#" class="menu-item">
+                  <img src="{{url_for('static',filename='image/bell.svg')}}">
+                  Admin Notification
+                </a>
+              </div>
+              <div class="side9">
+                <a href="#" class="menu-item">
+                  <img src="{{url_for('static',filename='image/question-circle.svg')}}">
+                  Help
+                </a>
+              </div>
+              <div class="side10">
+                <a href="#" class="menu-item">
+                  <img src="{{url_for('static',filename='image/moon.svg')}}">
+                  Dark Mode
+                </a>
+              </div>
+            </div>
+            <div class="search-dashboard">
+              <div class="search"></div>
+              <div class="container">
+                {% with messages = get_flashed_messages() %}
+                {% if messages %}
+                <ul class="message">
+                  {% for message in messages %}
+                  <li>{{ message }}</li>
+                  {% endfor %}
+                </ul>
+                {% endif %}
+                {% endwith %}
 
-      {% block content %}
+                {% block content %}
 
-      {% endblock %}
+                {% endblock %}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
     <footer>
       Copyright &copy;<span class="get-year"></span>Library Management System. All rights Reserved
