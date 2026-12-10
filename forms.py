@@ -9,7 +9,7 @@ class MemberCreateAccountForm(FlaskForm):
   email = StringField("Email",validators=[DataRequired(message="email should not exceed 20 characters"),Email(),Length(min=15,max=20)])
   phone = StringField("Phone",validators=[DataRequired(message="Phone numbers should not exceed 11 digits"),Length(min=7,max=11)])
   home_address = StringField("Home Address",validators=[DataRequired(message="Home address should not exceed 150 characters"),Length(min=2,max=100)])
-  submit = SubmitField("Create Member")
+  submit = SubmitField("Create User")
 
 
 class AddBookForm(FlaskForm):
@@ -40,7 +40,7 @@ class AdminLoginForm(FlaskForm):
   """Admin Login Form"""
   username = StringField("Username",validators=[DataRequired(message="username should not exceed 15 characters"),Length(min=6,max=15)])
   password = PasswordField("Password",validators=[DataRequired(message="password should not exceed 15 characters"),Length(min=7,max=15)])
-  submit = SubmitField("Login Admin")
+  submit = SubmitField("Admin Login")
 
 
 class BorrowBookForm(FlaskForm):
@@ -59,10 +59,10 @@ class DeleteBookForm(FlaskForm):
 
 
 class memberLoginForm(FlaskForm):
-  """Member Login Form"""
+  """User Login Form"""
   email = StringField("Email",validators=[DataRequired(message="Enter correct email"),Email(),Length(min=15,max=20)])
   phone = StringField("Phone",validators=[DataRequired(message="Phone number must be 11 digits"),Length(min=7,max=11)])
-  submit = SubmitField("Login Member")
+  submit = SubmitField("User Login")
 
 
 class ReturnBookForm(FlaskForm):

@@ -210,9 +210,10 @@ body {
   display: block;
 }
 
-.search {
+.search-container {
   display: flex;
   flex-direction: row;
+  justify-content: space-between;
   background-color: white;
   width: 580px;
   height: 30px;
