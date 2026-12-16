@@ -213,8 +213,7 @@ body {
 .search-container {
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
-  background-color: white;
+  column-gap: 10px;
   width: 580px;
   height: 30px;
   margin: 14px 14px;
@@ -269,7 +268,6 @@ form input[type="number"] {
 
 .btn:hover {
   background-color: blue;
-  color: black;
 }
 
 .member-admin {
@@ -492,6 +490,24 @@ header {
 .header-image img {
   width: 200px;
   height: 70px;
+}
+
+.text-search {
+  width: 220px;
+  height: 20px;
+  border-radius: 10px;
+  border: none;
+}
+
+.text-search::placeholder {
+  text-align: center;
+  font-size: xx-small;
+}
+
+.year {
+  font-size: xx-small;
+  text-align: center;
+  margin-top: 5px;
 }
 
 /*phone*/
