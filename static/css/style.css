@@ -213,7 +213,7 @@ body {
 .search-container {
   display: flex;
   flex-direction: row;
-  column-gap: 10px;
+  column-gap: 20px;
   width: 580px;
   height: 30px;
   margin: 14px 14px;
@@ -493,7 +493,7 @@ header {
 }
 
 .text-search {
-  width: 220px;
+  width: 360px;
   height: 20px;
   border-radius: 10px;
   border: none;
@@ -508,6 +508,17 @@ header {
   font-size: xx-small;
   text-align: center;
   margin-top: 5px;
+  color: gray;
+}
+
+.image-chat {
+  width: 10px;
+  height: 10px;
+}
+
+.notification-bell {
+  width: 10px;
+  height: 10px;
 }
 
 /*phone*/

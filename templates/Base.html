@@ -96,8 +96,12 @@
                   <input type="text" name="search-text" class="text-search" placeholder="search books,members,isbn etc">
                 </div>
                 <div class="year js-year"></div>
-                <div class="chat">chat</div>
-                <div class="notification-bar">notification</div>
+                <div class="chat">
+                  <img src="{{url_for('static',filename='image/chat-left.svg')}}" class="image-chat">
+                </div>
+                <div class="notification-bar">
+                  <img src="{{url_for('static',filename='image/bell.svg')}}" class="notification-bell">
+                </div>
               </div>
               <div class="container">
                 {% with messages = get_flashed_messages() %}
