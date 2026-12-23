@@ -68,7 +68,7 @@ body {
   width: 200px;
   height: 100vh;
   border-radius: 8px;
-  margin: 14px 9px;
+  margin: 14px 7px;
 }
 
 .head{
@@ -158,8 +158,8 @@ body {
 .side8 a {
   width: 110px;
   height: 10px;
-  margin-left: 16px;
-  padding: 10px 10px;
+  margin-left: 21px;
+  padding: 10px 8px;
   font-size: x-small;
   text-align: center;
   text-decoration: none;
@@ -221,6 +221,7 @@ body {
   margin: 14px 14px;
   border-radius: 10px;
 }
+
 
 .container {
   display: flex;
@@ -518,9 +519,31 @@ header {
   height: 10px;
 }
 
+.notification-bar {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
 .notification-bell {
   width: 10px;
   height: 10px;
+}
+
+.notification-count {
+  position: absolute;
+  top: -1px;
+  right: -8px;
+  background-color: red;
+  color: white;
+  font-size: 8px;
+  font-weight: bold;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 /*phone*/
