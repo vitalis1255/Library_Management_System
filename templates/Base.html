@@ -16,7 +16,6 @@
         </div>
         <div class="user-profile">
           <span>User Info: <strong>{{ session.get('email') }}</strong>({{ session.get('phone') }})</span>
-          <a href="{{url_for('logout')}}" class="btn">Logout</a>
         </div>
       </div>
       {% endif %}
@@ -87,6 +86,12 @@
                 <a href="#" class="menu-item">
                   <img src="{{url_for('static',filename='image/moon.svg')}}">
                   Dark Mode
+                </a>
+              </div>
+              <div class="side11">
+                <a href="{{url_for('logout')}}" class="menu-item">
+                  <img src="{{url_for('static',filename='image/arrow-right-short.svg')}}">
+                  Log out
                 </a>
               </div>
             </div>

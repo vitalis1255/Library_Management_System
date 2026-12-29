@@ -5,7 +5,7 @@
 }
 
 body {
-  background-color: white;
+  background-color: #e8edf3;;
   color: rgb(30,41,59);
   font-family: Arial, Helvetica, sans-serif;
   margin: 0;
@@ -15,18 +15,6 @@ body {
   min-height: 100vh;
   width: 100%;
   z-index: 1;
-}
-
-.main-background-color {
-  position: relative;
-  background-color: rgb(255,227,216);
-  min-height: 100vh;
-  margin: 120px 120px;
-  border-radius: 10px;
-  padding: 10px 10px;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
 }
 
 .light-peak-background-color {
@@ -44,7 +32,7 @@ body {
 }
 
 .main-dashboard-background-color{
-  background-color: #FFF0EA;
+  background-color: #e8edf3;;
   min-height: 100vh;
   margin: 5px 5px;
   border-radius: 10px;
@@ -53,22 +41,43 @@ body {
   overflow-y: hidden;
 }
 
+
 .main-container {
   display: flex;
   flex-direction: row;
+  height: 100vh;
   overflow: hidden;
+  position: relative;
 }
+
+
+.main-background-color,
+.light-peak-background-color,
+.main-dashboard-background-color {
+  height: 100vh;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
 
 .sidebar {
   display: flex;
   flex-direction: column;
   text-align: center;
   row-gap: 0.2rem;
-  background-color: white;
+  background-color: #172f50;
+  position: fixed;
+  top: 0;
+  left: 0;
   width: 200px;
   height: 100vh;
+  overflow-y: auto;
+  z-index: 1000;
+  box-sizing: border-box;
   border-radius: 8px;
-  margin: 14px 7px;
 }
 
 .head{
@@ -87,78 +96,86 @@ body {
 
 
 .side1 a {
-  width: 80px;
+  color: white;
+  width: 110px;
   height: 10px;
   text-align: center;
   margin-left: 16px;
-  padding: 10px 15px;
+  padding: 10px 8px;
   text-decoration: none;
   font-size: x-small;
 }
 
 .side2 a {
-  width: 90px;
+  color: white;
+  width: 110px;
   height: 10px;
-  margin-left: 16px;
-  padding: 10px 15px;
+  margin-left: 15px;
+  padding: 10px 8px;
   text-decoration: none;
   font-size: x-small;
 }
 
 .side3 a {
-  width: 60px;
+  color: white;
+  width: 110px;
   height: 10px;
   margin-left: 16px;
   font-size: x-small;
-  padding: 10px 15px;
+  padding: 10px 8px;
   text-align: center;
   text-decoration: none;
 }
 
 .side4 a {
-  width: 90px;
+  color: white;
+  width: 110px;
   height: 10px;
   margin-left: 15px;
-  padding: 10px 15px;
+  padding: 10px 8px;
   font-size: x-small;
   text-align: center;
   text-decoration: none;
 }
 
 .side5 a {
-  width: 90px;
+  color: white;
+  width: 110px;
   height: 10px;
   margin-left: 16px;
-  padding: 10px 15px;
+  padding: 10px 8px;
   font-size: x-small;
   text-align: center;
   text-decoration: none;
 }
 
 .side6 a {
-  width: 90px;
+  color: white;
+  width: 110px;
   height: 10px;
   margin-left: 16px;
-  padding: 10px 15px;
+  padding: 10px 8px;
   font-size: x-small;
   text-align: center;
   text-decoration: none;
 }
 
 .side7 a {
-  width: 90px;
+  color: white;
+  width: 110px;
   height: 10px;
   margin-left: 16px;
-  padding: 10px 15px;
+  padding: 10px 8px;
   font-size: x-small;
   text-align: center;
   text-decoration: none;
 }
 
 .side8 a {
+  color: white;
   width: 110px;
   height: 10px;
-  margin-left: 21px;
+  margin-left: 16px;
   padding: 10px 8px;
   font-size: x-small;
   text-align: center;
@@ -166,23 +183,36 @@ body {
 }
 
 .side9 a {
-  width: 60px;
+  color: white;
+  width: 110px;
   height: 10px;
   margin-left: 16px;
-  padding: 10px 15px;
+  padding: 10px 8px;
   font-size: x-small;
   text-align: center;
   text-decoration: none;
 }
 
 .side10 a {
-  width: 90px;
+  width: 110px;
   height: 10px;
   margin-left: 16px;
-  padding: 10px 15px;
+  padding: 10px 8px;
   font-size: x-small;
   text-align: center;
   text-decoration: none;
+  color: white;
+}
+
+.side11 a {
+  width: 110px;
+  height: 10px;
+  margin-left: 16px;
+  padding: 10px 8px;
+  font-size: x-small;
+  text-align: center;
+  text-decoration: none;
+  color: white;
 }
 
 .menu-item {
@@ -196,41 +226,72 @@ body {
 .menu-item img {
   width: 10px;
   height: 10px;
-  filter: brightness(0);
+  filter: invert(1);
   transition: 0.3s ease;
 }
 
 .menu-item:hover {
   color: white;
-  background-color: plum;
+  background-color: #29496f;
 }
 
 .menu-item:hover img {
   filter: brightness(0) invert(1);
 }
+
+
 .search-dashboard {
   display: block;
+  margin-left: 214px;
+  width: calc(100% - 214px);
+  height: 100vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+  box-sizing: border-box;
+  padding: 10px 15px;
+  scroll-behavior: smooth;
 }
+
+
+.search-dashboard::-webkit-scrollbar {
+  width: 7px;
+}
+
+.search-dashboard::-webkit-scrollbar-thumb {
+  background-color: #b8c5d6;
+  border-radius: 10px;
+}
+
+.search-dashboard::-webkit-scrollbar-track {
+  background-color: #f3f6fa;
+}
+
 
 .search-container {
   display: flex;
   flex-direction: row;
-  column-gap: 20px;
-  width: 580px;
-  height: 30px;
-  margin: 14px 14px;
+  column-gap: 50px;
+  align-items: center;
+  width: 100%;
+  height: 50px;
+  margin: 14px 0;
+  box-sizing: border-box;
   border-radius: 10px;
+  max-width: 100%;
 }
 
 
 .container {
   display: flex;
   flex-direction: column;
-  width: 580px;
-  height: 100%;
-  margin: 14px 14px;
+  width: 100%;
+  margin: 14px 0;
+  max-width: 100%;
+  min-height: calc(100vh - 80px);
   border-radius: 10px;
+  box-sizing: border-box;
 }
+
 
 form label {
   display: block;
@@ -244,7 +305,7 @@ form label {
 form input[type="password"],
 form input[type="text"],
 form input[type="number"] {
-  width: 550px;
+  width: 100%;
   padding: 0.75rem;
   background-color:white;
   border: 1px solid rgb(243,246,250);
@@ -259,7 +320,7 @@ form input[type="number"] {
   background-color: #007BFF;
   width: 100px;
   padding: 0.75rem;
-  margin-left: 230px;
+  margin-left: 360px;
   border: 1px solid rgb(37,99,235);
   border-radius: 6px;
   color: #FFFFFF;
@@ -545,6 +606,9 @@ header {
   align-items: center;
   justify-content: center;
 }
+
+
+
 
 /*phone*/
 @media (max-width:350px) {
