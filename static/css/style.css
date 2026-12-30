@@ -671,6 +671,11 @@ hr {
   margin: 0 10px;
 }
 
+.admin-dashboard-content {
+  display: flex;
+  flex-direction: column;
+}
+
 .head-dashboard {
   display: flex;
   flex-direction: row;
@@ -742,6 +747,49 @@ hr {
   color: #718096;
   margin: 0;
   font-size: 12px;
+}
+
+#admin-utility-blocks {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 17px;
+  margin-top: 10px;
+}
+
+.block-1 {
+  padding: 19px 20px;
+  min-height: 160px;
+  background: #fff;
+  border: 1px solid #e8edf3;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #19365b08;
+}
+
+.block-2 {
+  padding: 19px 20px;
+  min-height: 160px;
+  background: #fff;
+  border: 1px solid #e8edf3;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #19365b08;
+}
+
+.block-3 {
+  padding: 19px 20px;
+  min-height: 160px;
+  background: #fff;
+  border: 1px solid #e8edf3;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #19365b08;
+}
+
+.block-4 {
+  padding: 19px 20px;
+  min-height: 160px;
+  background: #fff;
+  border: 1px solid #e8edf3;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #19365b08;
 }
 
 /*phone*/
