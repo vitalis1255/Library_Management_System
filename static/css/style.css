@@ -80,59 +80,100 @@ body {
   border-radius: 8px;
 }
 
-.head{
-  display:block;
+.head-container{
+  display:flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin-top: 15px;
+  margin-left: 2px;
+  column-gap: 0.4rem;
+}
+
+.image-head-lib img {
+  width: 50px;
+  height: 50px;
+  margin-left: 2px;
+}
+
+.my-image {
+  background-color: #2d5b91;
+  padding-top: 6px;
+  padding-left: 6px;
+  padding-right: 6px;
+  padding-bottom: 2px;
+  border-radius: 5px;
+}
+
+.my-image img {
+  background-color: white;
+}
+
+.lib-color {
+  color: white;
+  font-size: small;
+}
+
+.port {
+  color: #9db4d0;
+  font-size: small;
+}
+
+.main-menu {
+  font-size: xx-small;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: #91a6c0;
+  padding:0 16px;
+  text-align: left;
   margin: 0;
-}
-
-.image-png img {
-  width: 150px;
-  height: 130px;
-}
-
-.image-png span {
-  font-size: 8px;
+  margin-left: 10px;
+  margin-top: 27px;
 }
 
 
 .side1 a {
   color: white;
-  width: 110px;
+  width: 150px;
+  min-height: 30px;
   height: 10px;
   text-align: center;
   margin-left: 16px;
-  padding: 10px 8px;
+  padding: 8px 10px;
   text-decoration: none;
   font-size: x-small;
 }
 
 .side2 a {
   color: white;
-  width: 110px;
+  width: 150px;
+  min-height: 30px;
   height: 10px;
   margin-left: 15px;
-  padding: 10px 8px;
+  padding: 8px 10px;
   text-decoration: none;
   font-size: x-small;
 }
 
 .side3 a {
   color: white;
-  width: 110px;
+  width: 150px;
+  min-height: 30px;
   height: 10px;
   margin-left: 16px;
   font-size: x-small;
-  padding: 10px 8px;
+  padding: 8px 10px;
   text-align: center;
   text-decoration: none;
 }
 
 .side4 a {
   color: white;
-  width: 110px;
+  width: 150px;
+  min-height: 30px;
   height: 10px;
   margin-left: 15px;
-  padding: 10px 8px;
+  padding: 8px 10px;
   font-size: x-small;
   text-align: center;
   text-decoration: none;
@@ -140,10 +181,11 @@ body {
 
 .side5 a {
   color: white;
-  width: 110px;
+  width: 150px;
+  min-height: 30px;
   height: 10px;
   margin-left: 16px;
-  padding: 10px 8px;
+  padding: 8px 10px;
   font-size: x-small;
   text-align: center;
   text-decoration: none;
@@ -151,10 +193,11 @@ body {
 
 .side6 a {
   color: white;
-  width: 110px;
+  width: 150px;
+  min-height: 30px;
   height: 10px;
   margin-left: 16px;
-  padding: 10px 8px;
+  padding: 8px 10px;
   font-size: x-small;
   text-align: center;
   text-decoration: none;
@@ -162,10 +205,11 @@ body {
 
 .side7 a {
   color: white;
-  width: 110px;
+  width: 150px;
+  min-height: 30px;
   height: 10px;
   margin-left: 16px;
-  padding: 10px 8px;
+  padding: 8px 10px;
   font-size: x-small;
   text-align: center;
   text-decoration: none;
@@ -173,10 +217,13 @@ body {
 
 .side8 a {
   color: white;
-  width: 110px;
+  width: 150px;
+  min-height: 30px;
   height: 10px;
   margin-left: 16px;
-  padding: 10px 8px;
+  padding: 8px 10px;
+  box-sizing: border-box;
+  white-space: nowrap;
   font-size: x-small;
   text-align: center;
   text-decoration: none;
@@ -184,20 +231,22 @@ body {
 
 .side9 a {
   color: white;
-  width: 110px;
+  width: 150px;
+  min-height: 30px;
   height: 10px;
   margin-left: 16px;
-  padding: 10px 8px;
+  padding: 8px 10px;
   font-size: x-small;
   text-align: center;
   text-decoration: none;
 }
 
 .side10 a {
-  width: 110px;
+  width: 150px;
   height: 10px;
   margin-left: 16px;
-  padding: 10px 8px;
+  padding: 8px 10px;
+  min-height: 30px;
   font-size: x-small;
   text-align: center;
   text-decoration: none;
@@ -205,10 +254,11 @@ body {
 }
 
 .side11 a {
-  width: 110px;
+  width: 150px;
   height: 10px;
+  min-height: 30px;
   margin-left: 16px;
-  padding: 10px 8px;
+  padding: 8px 10px;
   font-size: x-small;
   text-align: center;
   text-decoration: none;
@@ -217,10 +267,17 @@ body {
 
 .menu-item {
   display: flex;
-  color: black;
+  align-items: center;
+  width: 150px;
+  height: 30px;
+  margin: 0 auto;
+  padding: 0 10px;
+  color: white;
+  text-decoration: none;
+  box-sizing: border-box;
   transition: 0.3s ease;
   border-radius: 10px;
-  column-gap: 5px;
+  column-gap: 8px;
 }
 
 .menu-item img {

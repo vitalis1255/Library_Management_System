@@ -23,10 +23,16 @@
         <div class="main-dashboard-background-color">
           <div class="main-container">
             <div class="sidebar">
-              <div class="head">
-                <div class="image-png">
-                  <img src="{{url_for('static',filename='image/library_logo.png')}}">
+              <div class="head-container">
+                <div class="my-image">
+                  <img src="{{url_for('static',filename='image/justify.svg')}}" class="image-head-lib">
                 </div>
+                <div class="text-image-head">
+                  <span class="lib-color">LIBRARY</span><span class="port">PORTAL</span>
+                </div>
+              </div>
+              <div class="main-menu">
+                MAIN MENU
               </div>
               <div class="side1">
                 <a href="{{url_for('admin_dashboard_portal_view')}}" class="menu-item">
