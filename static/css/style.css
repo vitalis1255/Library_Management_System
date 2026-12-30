@@ -77,7 +77,6 @@ body {
   overflow-y: auto;
   z-index: 1000;
   box-sizing: border-box;
-  border-radius: 8px;
 }
 
 .head-container{
