@@ -433,7 +433,7 @@ form input[type="number"] {
   margin-top: 5px;
 }
 
-.hr {
+hr {
   margin-top: 2rem;
 }
 
@@ -634,6 +634,7 @@ header {
 .image-chat {
   width: 10px;
   height: 10px;
+  cursor: pointer;
 }
 
 .notification-bar {
@@ -670,7 +671,78 @@ hr {
   margin: 0 10px;
 }
 
+.head-dashboard {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
 
+.ad-administrator-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 0.6rem;
+}
+
+.administrator-right {
+  display: block;
+  font-size: xx-small;
+}
+
+.ad {
+  text-align: center;
+  display: grid;
+  place-items: center;
+  font-size: xx-small;
+  background: #dceafe;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: #24528c;
+}
+
+#pages-dashboard {
+  font-size: xx-small;
+}
+
+.admin-dashboard-h4 {
+  font-size: small;
+  margin: 0 0 7px;
+}
+
+.admin-dashboard-content hr {
+  border: none;
+  border-top: 0.1px solid gainsboro;
+  border-width: 0.1px;
+  margin:15px 15px;
+}
+
+.administrator-up {
+  margin-bottom: 3px;
+}
+
+#admin-account {
+  color: #8b98a8;
+}
+
+.library-overview-admin {
+  display: block;
+}
+
+#library-overview {
+  font-size: 10px;
+  letter-spacing: 1.4px;
+  color: #2563eb;
+  font-weight: 700;
+  margin: 0 0 7px
+}
+
+.what-happening {
+  color: #718096;
+  margin: 0;
+  font-size: 12px;
+}
 
 /*phone*/
 @media (max-width:350px) {
